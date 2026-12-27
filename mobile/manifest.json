@@ -1,0 +1,37 @@
+{
+    "name" : "音箱遥控",
+    "appid" : "__UNI__08A5A0D",
+    "description" : "音箱本地遥控",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "transformPx" : false,
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "distribute" : {
+            "android" : {
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>"
+                ]
+            },
+            "ios" : {
+                "privacyDescription" : {
+                    "NSLocalNetworkUsageDescription" : "用于连接并控制您的音箱。"
+                },
+                "capabilities" : {
+                    "plists" : {
+                        "NSAppTransportSecurity" : {
+                            "NSAllowsLocalNetworking" : true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "vueVersion" : "2",
+    "uniStatistics" : {
+        "enable" : false
+    }
+}

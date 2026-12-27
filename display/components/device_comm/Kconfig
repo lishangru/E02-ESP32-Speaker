@@ -1,0 +1,7 @@
+menu "Speaker board communication"
+config SPEAKER_UI_DEMO
+    bool "Explicit standalone UI demo (no real device control)"
+    default n
+    help
+        保留原有演示页面。真实模式断线时不自动回退为模拟状态。
+endmenu

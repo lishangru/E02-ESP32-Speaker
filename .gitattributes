@@ -1,0 +1,8 @@
+* -text
+*.bin binary
+*.pcm binary
+*.step binary
+*.stl binary
+*.epro binary
+*.xlsx binary
+*.png binary
